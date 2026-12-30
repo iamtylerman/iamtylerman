@@ -1,4 +1,4 @@
-# Principal Cyber Engineer
+#Cyber Engineer
 
 I'm a U.S. Marine Corps veteran and cybersecurity professional with a background in cybersecurity engineering, infrastructure security, vulnerability management and the Risk Management Framework (RMF).
 
